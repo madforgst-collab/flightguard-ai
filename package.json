@@ -1,0 +1,36 @@
+{
+  "name": "flightguard-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI predicts the latest safe departure time so you never miss your flight or train.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit",
+    "test:engine": "tsx src/engine/predictDeparture.test.ts && tsx src/engine/probabilistic.test.ts && tsx src/engine/guard.test.ts && tsx src/services/flightSearch.test.ts && tsx src/services/airports.test.ts && tsx src/services/slots.test.ts && tsx src/services/llm/numberGuard.test.ts && tsx src/services/llm/intel.test.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "framer-motion": "^11.3.8",
+    "lucide-react": "^0.408.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.6",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3",
+    "tz-lookup": "^6.1.25",
+    "vite": "^5.3.4"
+  }
+}

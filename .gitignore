@@ -1,0 +1,15 @@
+# Dependencies & build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets — only .env.example belongs in the repo (T10)
+.env
+.env.local
+.env.*.local
+
+# Local byproducts
+folder leave/
+
+# Packaging byproducts
+*.zip
