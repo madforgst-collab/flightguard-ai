@@ -13,3 +13,5 @@ folder leave/
 
 # Packaging byproducts
 *.zip
+.vercel
+.env*
